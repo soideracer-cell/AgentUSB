@@ -1,0 +1,15 @@
+schema_version: 1
+name: AgentUSB
+description: Portable personal capability asset hub (Tools, Workflows, Skills)
+paths:
+  tools: tools
+  workflows: workflows
+  skills: skills
+  assets: assets
+  runs: runs
+  runtimes: .runtimes
+  runtimes_bin: .runtimes/bin
+  uv_python: .runtimes/python
+  uv_cache: .runtimes/uv-cache
+  models: .runtimes/models
+  catalog: catalog.json

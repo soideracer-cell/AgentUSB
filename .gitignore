@@ -1,0 +1,11 @@
+# Machine-local overrides, bundled binaries/models, and ephemeral runtime state
+local.env.yaml
+.env
+.runtimes/
+runs/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtualenvs inside assets are rebuilt automatically from uv.lock / .runtimes/uv-cache
+**/.venv/
